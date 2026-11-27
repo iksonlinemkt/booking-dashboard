@@ -2143,7 +2143,7 @@ const TEAM_MAP={
   "A6151":"BN-B","A5950":"BN-B","A3156":"BN-B",
   "A0055":"KS","A5199":"KS"
 };
-const BR_NAME={"BN":"บางนา","BS":"บางเสาธง","KS":"เกษตร","SR":"ศรีนครินทร์","FT":"คุณชาญศักดิ์","HO":"สำนักงานใหญ่"};
+const BR_NAME={"BN":"บางนา","BS":"บางเสาธง","KS":"เกษตร","SR":"ศรีนครินทร์","FT":"คุณชาญศักดิ์","HO":"วัลลภินทร์"};
 
 // แปลงค่า dd/mm/yyyy input → YYYY-MM-DD ใส่ hidden field
 function applyDMY(id){
@@ -3105,9 +3105,9 @@ function buildSC9Table(containerId, bkData, rsData){
     return{pup,mux,tot:pup+mux};
   }
 
-  // แสดงครบทุกสาขา/ทีมขายเสมอ (BN/SR/BS/KS + FT = เซลล์คุณชาญศักดิ์) ไม่ซ่อนแถวที่ยังไม่มีข้อมูลเดือนนี้ —
-  // ไม่รวม HO (สนญ.) เพราะไม่ใช่ทีมขาย
-  const REAL_BRANCHES=['BN','SR','BS','KS','FT'];
+  // แสดงครบทุกสาขา/ทีมขายเสมอ (BN/SR/BS/KS + FT = เซลล์คุณชาญศักดิ์ + HO = เซลล์วัลลภินทร์)
+  // ไม่ซ่อนแถวที่ยังไม่มีข้อมูลเดือนนี้
+  const REAL_BRANCHES=['BN','SR','BS','KS','FT','HO'];
   const activeBrs=REAL_BRANCHES;
 
   // totals
